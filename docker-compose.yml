@@ -22,7 +22,7 @@ services:
 
   # ── Node.js Application ──
   node-app:
-    image: two-tier-backend
+    image: aashirsiddiqui/two-tier-backend:latest 
     container_name: node-app
     restart: unless-stopped
     env_file:
